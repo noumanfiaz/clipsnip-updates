@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "forceUpdate": true,
-  "changelog": "• Online auto-update test successful!\n• Performance & stability improvements",
-  "apkUrl": "https://github.com/noumanfiaz/clipsnip-updates/releases/download/v1.0.1/clipsnip.apk"
+  "changelog": "• Fixed X (Twitter) video & photo 403 download error\n• Faster X/Twitter preview & direct HD MP4 clipping",
+  "apkUrl": "https://github.com/noumanfiaz/clipsnip-updates/releases/download/v1.0.3/clipsnip.apk"
 }
