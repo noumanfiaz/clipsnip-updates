@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "forceUpdate": true,
-  "changelog": "• Auto-updates video engine in background\n• Cleaner download error messages",
+  "changelog": "• bug fixes",
   "apkUrl": "https://github.com/noumanfiaz/clipsnip-updates/releases/latest/download/clipsnip.apk"
 }
