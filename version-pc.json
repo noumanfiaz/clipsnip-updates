@@ -1,7 +1,7 @@
 {
   "versionCode": 8,
   "versionName": "1.0.7",
-  "forceUpdate": true,
-  "changelog": "• Browser address bar now defaults to Google Search for keywords\n• Added Amazon quick shortcut button\n• Fixed Amazon & web HLS/MP4 video detection with Android-style Download Video button\n• Added built-in GitHub auto-updater for ClipSnip PC",
-  "installerUrl": "https://github.com/noumanfiaz/clipsnip-updates/releases/download/v1.0.6/ClipSnip-Setup-v1.0.6.exe"
+  "forceUpdate": false,
+  "changelog": "• Added direct Full Download button next to Clip in YouTube search results with instant Quality/Resolution picker\n• Default Google Search in Browser address bar\n• Added Amazon quick shortcut button & fixed Amazon HLS/MP4 video download\n• Built-in GitHub Auto-Update for ClipSnip PC",
+  "installerUrl": "https://github.com/noumanfiaz/clipsnip-updates/releases/download/v1.0.7/ClipSnip.exe"
 }
