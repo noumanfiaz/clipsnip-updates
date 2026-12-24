@@ -2,6 +2,6 @@
   "versionCode": 10,
   "versionName": "1.0.9",
   "forceUpdate": true,
-  "changelog": "• bug fixes",
+  "changelog": "• Fixed missing HD qualities (1080p & 720p now always available on YouTube)\n• Fixed corrupt / 'Can't play video' downloads by prioritizing universal H.264 + AAC MP4\n• Added automatic playability verification before saving — corrupt files are retried/recoded and never shown as downloaded\n• Removed AI B-Roll tab & ML Kit bloat for a faster, lighter app",
   "apkUrl": "https://github.com/noumanfiaz/clipsnip-updates/releases/latest/download/ClipSnip-v1.0.9.apk"
 }
